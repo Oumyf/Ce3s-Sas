@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team-members",
+  "info": {
+    "singularName": "team-member",
+    "pluralName": "team-members",
+    "displayName": "Team Member"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": false
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "specialties": {
+      "type": "string"
+    },
+    "initials": {
+      "type": "string"
+    },
+    "banner_gradient": {
+      "type": "string"
+    },
+    "initials_color": {
+      "type": "string"
+    },
+    "linkedin": {
+      "type": "string"
+    },
+    "is_permanent": {
+      "type": "boolean"
+    },
+    "order": {
+      "type": "integer"
+    }
+  }
+}
